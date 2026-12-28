@@ -69,16 +69,17 @@ def take_photo():
     This function is NOT complete. Takes a photo when the FlatSat is shaken.
     Replace psuedocode with your own code.
     """
+    picam2.start()
     while True:
         accelx, accely, accelz = accel_gyro.acceleration
 
         #CHECKS IF READINGS ARE ABOVE THRESHOLD
-            #PAUSE
-            #name = ""     #First Name, Last Initial  ex. MasonM
-            #TAKE PHOTO
-            #PUSH PHOTO TO GITHUB
-        
-        #PAUSE
+        time.sleep(3)    #PAUSE
+        name = "RohitV"     #First Name, Last Initial  ex. MasonM
+        imgname = img_gen(name)
+        picam2.capture(imgname)    #TAKE PHOTO
+        git_push()    #PUSH PHOTO TO GITHUB       
+        time.sleep(2) #PAUSE
 
 
 def main():
