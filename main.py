@@ -28,9 +28,10 @@ FOLDER_PATH = "/images"   #Your image folder path in your GitHub repo: ex. /Imag
 
 #imu and camera initialization
 i2c = board.I2C()
-accel_gyro = LSM6DS(i2c)
+# accel_gyro = LSM6DS(i2c)
 # mag = LIS3MDL(i2c, address=0x1E)
 # picam2 = Picamera2()
+print(i2c)
 print("IMU and Camera Initialized")
 
 
