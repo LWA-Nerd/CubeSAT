@@ -14,12 +14,12 @@ You will need to complete the take_photo() function and configure the VARIABLES 
 #DATE:
 
 #import libraries
-import time
-import board
-from adafruit_lsm6ds.lsm6dsox import LSM6DSOX as LSM6DS
-from adafruit_lis3mdl import LIS3MDL
-from git import Repo
-from picamera2 import Picamera2
+# import time
+# import board
+# from adafruit_lsm6ds.lsm6dsox import LSM6DSOX as LSM6DS
+# from adafruit_lis3mdl import LIS3MDL
+# from git import Repo
+# from picamera2 import Picamera2
 
 #VARIABLES
 THRESHOLD = 0      #Any desired value from the accelerometer
@@ -27,10 +27,10 @@ REPO_PATH = "main.py"     #Your github repo path: ex. /home/pi/FlatSatChallenge
 FOLDER_PATH = "/images"   #Your image folder path in your GitHub repo: ex. /Images
 
 #imu and camera initialization
-i2c = board.I2C()
-accel_gyro = LSM6DS(i2c)
-mag = LIS3MDL(i2c, address=0x1E)
-picam2 = Picamera2()
+# i2c = board.I2C()
+# accel_gyro = LSM6DS(i2c)
+# mag = LIS3MDL(i2c, address=0x1E)
+# picam2 = Picamera2()
 
 
 def git_push():
@@ -69,17 +69,18 @@ def take_photo():
     This function is NOT complete. Takes a photo when the FlatSat is shaken.
     Replace psuedocode with your own code.
     """
-    picam2.start()
-    while True:
-        accelx, accely, accelz = accel_gyro.acceleration
+    # picam2.start()
+    # while True:
+    #     accelx, accely, accelz = accel_gyro.acceleration
 
-        #CHECKS IF READINGS ARE ABOVE THRESHOLD
-        time.sleep(3)    #PAUSE
-        name = "RohitV"     #First Name, Last Initial  ex. MasonM
-        imgname = img_gen(name)
-        picam2.capture(imgname)    #TAKE PHOTO
-        git_push()    #PUSH PHOTO TO GITHUB       
-        time.sleep(2) #PAUSE
+    #     #CHECKS IF READINGS ARE ABOVE THRESHOLD
+    #     time.sleep(3)    #PAUSE
+    #     name = "RohitV"     #First Name, Last Initial  ex. MasonM
+    #     imgname = img_gen(name)
+    #     picam2.capture(imgname)    #TAKE PHOTO
+    #     git_push()    #PUSH PHOTO TO GITHUB       
+    #     time.sleep(2) #PAUSE
+    print("Function is running")
 
 
 def main():
