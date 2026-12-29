@@ -30,7 +30,7 @@ FOLDER_PATH = "/images"   #Your image folder path in your GitHub repo: ex. /Imag
 i2c = board.I2C()
 accel_gyro = LSM6DS(i2c)
 mag = LIS3MDL(i2c, address=0x1E)
-picam2 = Picamera2()
+# picam2 = Picamera2()
 print(accel_gyro)
 print("IMU and Camera Initialized")
 
