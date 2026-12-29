@@ -14,8 +14,8 @@ You will need to complete the take_photo() function and configure the VARIABLES 
 #DATE:
 
 #import libraries
-# import time
-# import board
+import time
+import board
 from adafruit_lsm6ds.lsm6dsox import LSM6DSOX as LSM6DS
 from adafruit_lis3mdl import LIS3MDL
 from git import Repo
@@ -27,7 +27,7 @@ REPO_PATH = "main.py"     #Your github repo path: ex. /home/pi/FlatSatChallenge
 FOLDER_PATH = "/images"   #Your image folder path in your GitHub repo: ex. /Images
 
 #imu and camera initialization
-# i2c = board.I2C()
+i2c = board.I2C()
 # accel_gyro = LSM6DS(i2c)
 # mag = LIS3MDL(i2c, address=0x1E)
 # picam2 = Picamera2()
